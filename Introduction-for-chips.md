@@ -1,0 +1,2 @@
+As I said in introduction I used two LEDs, two Arduino Uno, two pushbuttons, one LCD, one RF wireless transmitter, one RF wireless receiver and a potentiometer for my final project. For the pushbutton and LED, it’s very easy to use. I will talk more about the RF wireless transmitter and the receiver. I use MX-05V/XD-RF-5V and these are the image for them.
+![RF wireless](https://www.google.com/search?q=MX-FS-03V+/+MX-05V&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiWovee1cvMAhUDox4KHRZ5DLgQ_AUICCgC&biw=1440&bih=784#imgrc=RjgDV8gSPZex6M%3A)
