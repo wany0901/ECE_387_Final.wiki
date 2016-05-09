@@ -1,1 +1,4 @@
 The add value for my project is the pushbutton and the LCD. I add one pushbutton to control the transmitter. If i push the pushbutton, the transmitter will send the radio signal to the receiver. And for the pushbutton in receiver part, I use this pushbutton to control the waiting time before the light off. Press the button once means wait 5 minutes before turn off the light and twice means 10 minutes and three times means 15 minutes. I also add the LCD to show after how many minutes the light will be turned off. 
+
+Cost:
+The total cost for my project is about $75. I bought a kit($35) include The LCD, breadboard, wires, LEDs and pushbuttons. I also bought two Arduino($33) and the RF wireless transmitter and receiver are really cheap($2).
